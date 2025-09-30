@@ -1,0 +1,2 @@
+ID,Name,Age,Gender,Crime,Section,Punishment,Severity,Status,DateOfCrime,JailName,PoliceStation,CrimeLocation,PreviousConvictions,BailAmount,Accomplices,Notes,Nationality,Height,Weight,EyeColor,HairColor,FingerprintID,PhotoFile,CreatedAt
+1,Ramesh Kumar,30,Male,Theft,420,3 years imprisonment,Medium,Jailed,2025-08-10,Tihar Jail,Central PS,Hyderabad,1,5000.0,Suresh Mahesh,Repeat Offender,Indian,175.0,70.0,Brown,Black,FP123456,photo_ramesh.jpg,2025-09-30 12:06:09
